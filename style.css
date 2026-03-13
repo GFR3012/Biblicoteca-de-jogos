@@ -1,0 +1,280 @@
+/* ==========================
+   RESET GERAL
+========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* garante footer sempre no final */
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* ==========================
+   HEADER
+========================== */
+header {
+  background: #222;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* ==========================
+   NAV HORIZONTAL
+========================== */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #00bfff;
+  color: #111;
+}
+
+/* ==========================
+   INPUT PESQUISA
+========================== */
+input#pesquisa {
+  margin: 20px auto;
+  display: block;
+  padding: 10px;
+  width: 220px;
+  border-radius: 5px;
+  border: none;
+  font-size: 14px;
+}
+
+/* ==========================
+   CONTAINERS DE CARDS
+========================== */
+.container,
+.container-home {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ==========================
+   CARDS JOGOS (vertical)
+========================== */
+.card {
+  background: #222;
+  border-radius: 10px;
+  width: 250px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,191,255,0.6);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+  margin: 10px 0 5px 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+.card p {
+  margin: 0 10px 15px 10px;
+  font-size: 14px;
+  color: #ccc;
+  text-align: center;
+}
+
+/* ==========================
+   CARDS HOME (horizontal)
+========================== */
+a.card-home {
+  display: flex;
+  background: #222;
+  border-radius: 10px;
+  width: 500px;
+  height: 140px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a.card-home:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,191,255,0.6);
+}
+
+a.card-home img {
+  width: 180px;
+  height: 140px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 10px 0 0 10px;
+}
+
+.texto-home {
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.texto-home h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.texto-home p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.3;
+}
+
+/* ==========================
+   INTRO (HOME)
+========================== */
+.intro {
+  max-width: 700px;
+  margin: 40px auto 20px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.intro p {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* ==========================
+   SOBRE
+========================== */
+.sobre {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+  color: white;
+  flex: 1; /* empurra footer para baixo se conteúdo curto */
+}
+
+.sobre h2 {
+  margin-top: 30px;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.sobre ul {
+  list-style-type: disc;
+  padding-left: 40px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+/* ==========================
+   FORMULÁRIO DE CONTATO
+========================== */
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.contato input,
+.contato textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.contato textarea {
+  height: 120px;
+}
+
+.contato button {
+  padding: 12px;
+  background-color: #00bfff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contato button:hover {
+  background-color: #009acd;
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  background: #222;
+  color: #777;
+  margin-top: auto; /* sempre no final */
+}
+
+/* ==========================
+   MAIN FLEXÍVEL
+========================== */
+.flex-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
